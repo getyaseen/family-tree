@@ -1,0 +1,6 @@
+{
+  "name": "Human Connect",
+  "description": "Large-scale family genealogy, interactive multi-mode tree visualizer, relationship finder, WhatsApp branch collector, and vector PDF & offline viewer exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
